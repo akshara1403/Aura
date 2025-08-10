@@ -1,0 +1,63 @@
+:root{
+    --main-color:#29d978;
+    --primary:#f0fff7;
+    --black:#141414;
+    --white:#fff;
+    --bg: #f2f2f2;
+    --light-black:#666;
+ }
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+  }
+  
+  .form-box {
+    background: #fff;
+    padding: 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    margin: 20px 0;
+    max-width: 800px;
+  }
+  
+  .form-box header {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 20px;
+  }
+  
+  .form-box .field {
+    margin-bottom: 15px;
+  }
+  
+  .form-box .field label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+  }
+  
+  .form-box .field input,
+  .form-box .field select,
+  .form-box .field textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+  }
+  
+  .form-box .field input[type="submit"] {
+    background: #29d978;
+    color: #fff;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+  }
+  
+  .form-box .field input[type="submit"]:hover {
+    background: #29d978;
+  }
+
+  
